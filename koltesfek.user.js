@@ -1,3 +1,5 @@
+// @updateURL    https://raw.githubusercontent.com/Timetrail-Ltd/koltesfek/refs/heads/main/koltesfek.user.js
+// @downloadURL  https://raw.githubusercontent.com/Timetrail-Ltd/koltesfek/refs/heads/main/koltesfek.user.js
 // ==UserScript==
 // @name         Költésfék
 // @namespace    https://timetrail.hu
